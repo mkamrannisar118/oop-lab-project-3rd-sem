@@ -1,0 +1,29 @@
+========================================================
+                 THE LOCKER HEIST
+          A Detective Game backed by OOP Principles
+========================================================
+
+Developed By:
+  [Muhammad Kamran] | [25F-0655]
+  [Muhammad Ali] | [25F-0675]
+
+Course: CL1004 - Object Oriented Programming
+Section: CS - 3 - ABC
+Semester: Fall 2026
+Lab Instructor: [Miss Zainab Noor]
+
+-------------- ABOUT THE GAME --------------
+A wealthy business owner hosted a party at their cottage.
+During the party, a locker hidden behind a bookshelf in the
+Study Room was robbed. Eight people were present and one is
+responsible for the theft. The owner's Personal Assistant
+has hired you as a private detective to investigate the case.
+
+-------------- YOUR MISSION --------------
+Visit seven cottage locations and interview eight people.
+Collect letter tiles, place them on the Scrabble board, form
+two words, and identify the culprit before your credibility
+or available turns run out.
+
+Good luck, Detective.
+========================================================
